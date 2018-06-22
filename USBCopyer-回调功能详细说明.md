@@ -1,14 +1,3 @@
----
-urlname: usbcopyer-callback
-date: 2018-06-22 19:16:47
-title: USBCopyer 回调功能详细说明
-tags: 
-   - Windows
-   - 程序
-   - 代码
-categories: 编程
----
-
 "回调" 是 USBCopyer V5.0 新引入的一个概念，它用于在 USBCopyer 执行特定操作时触发用户指定的代码或程序，以便实现某种高级的、程序没有提供的功能。     
 # 基本使用方法：
 1. 在USBCopyer设置打开回调的开关
